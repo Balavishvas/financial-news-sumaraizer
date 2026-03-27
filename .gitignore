@@ -1,0 +1,13 @@
+venv/
+venv2/
+__pycache__/
+.vscode/
+.idea/
+*.pyc
+models/
+data/
+*.parquet
+.env
+.env.*
+.HF_TOKEN
+.env.local
